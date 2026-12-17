@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="300" fill="#faf7f0"/>
+<text x="450" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#2b1b12">Cas 1 · NotebookLM: document → conversa</text>
+<g font-size="15" text-anchor="middle">
+<rect x="30" y="80" width="170" height="90" rx="10" fill="#f2e6cf" stroke="#2b1b12" stroke-width="2"/>
+<text x="115" y="118" fill="#2b1b12" font-weight="bold">INPUT</text><text x="115" y="142" fill="#2b1b12">document escrit</text>
+<rect x="250" y="80" width="400" height="90" rx="10" fill="#e9b44c" stroke="#2b1b12" stroke-width="2"/>
+<text x="450" y="110" fill="#2b1b12" font-weight="bold">PROCESS (hibridació)</text>
+<text x="450" y="134" fill="#2b1b12">resum acadèmic + tertúlia de ràdio</text>
+<text x="450" y="154" fill="#2b1b12">+ síntesi de veu</text>
+<rect x="700" y="80" width="170" height="90" rx="10" fill="#c8573a" stroke="#2b1b12" stroke-width="2"/>
+<text x="785" y="118" fill="#fff" font-weight="bold">OUTPUT</text><text x="785" y="142" fill="#fff">àudio tipus podcast</text>
+</g>
+<g stroke="#2b1b12" stroke-width="3" fill="#2b1b12"><line x1="205" y1="125" x2="243" y2="125"/><polygon points="248,125 238,119 238,131"/><line x1="655" y1="125" x2="693" y2="125"/><polygon points="698,125 688,119 688,131"/></g>
+<g font-size="14" fill="#2b1b12" text-anchor="middle">
+<text x="450" y="215">Multimèdia: text + àudio un al costat de l'altre, sense interactuar.</text>
+<text x="450" y="240" font-weight="bold">Hibridació: les tècniques es fusionen i el contingut es transcodifica.</text>
+<text x="450" y="272" font-size="12">Font: Wang (2024); Manovich (2013, p. 166-171).</text></g>
+</svg>

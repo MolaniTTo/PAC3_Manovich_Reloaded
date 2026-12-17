@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="300" fill="#faf7f0"/>
+<text x="450" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#2b1b12">Cas 2 · Vibe coding: llenguatge natural → programa</text>
+<g font-size="15" text-anchor="middle">
+<rect x="30" y="70" width="190" height="80" rx="10" fill="#f2e6cf" stroke="#2b1b12" stroke-width="2"/>
+<text x="125" y="104" fill="#2b1b12" font-weight="bold">Persona</text><text x="125" y="128" fill="#2b1b12">descriu què vol</text>
+<rect x="355" y="70" width="190" height="80" rx="10" fill="#e9b44c" stroke="#2b1b12" stroke-width="2"/>
+<text x="450" y="104" fill="#2b1b12" font-weight="bold">Assistent d'IA</text><text x="450" y="128" fill="#2b1b12">genera codi</text>
+<rect x="680" y="70" width="190" height="80" rx="10" fill="#c8573a" stroke="#2b1b12" stroke-width="2"/>
+<text x="775" y="104" fill="#fff" font-weight="bold">Programa</text><text x="775" y="128" fill="#fff">s'executa i es prova</text>
+</g>
+<g stroke="#2b1b12" stroke-width="3" fill="#2b1b12"><line x1="225" y1="110" x2="348" y2="110"/><polygon points="353,110 343,104 343,116"/><line x1="550" y1="110" x2="673" y2="110"/><polygon points="678,110 668,104 668,116"/></g>
+<path d="M775 156 V190 H125 V156" fill="none" stroke="#2b1b12" stroke-width="2.5" stroke-dasharray="7 5"/>
+<polygon points="125,152 119,162 131,162" fill="#2b1b12"/>
+<text x="450" y="184" text-anchor="middle" font-size="14" fill="#2b1b12" font-weight="bold">bucle: provar → corregir amb una nova frase</text>
+<g font-size="14" fill="#2b1b12" text-anchor="middle">
+<text x="450" y="228">Es barregen el llenguatge de programació i el de la conversa.</text>
+<text x="450" y="250">La persona fa alhora de dissenyadora, clienta i revisora.</text>
+<text x="450" y="280" font-size="12">Font: Kolirin (2025); Manovich (2013).</text></g>
+</svg>
